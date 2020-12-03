@@ -1,0 +1,15 @@
+# Tips on building
+
+If you have any tips on building maps, feel free to share them here!
+
+# Region setup
+
+Once the map is built, the regions must be set up. Using the plasmid add_region stick, attainable with `/give <username> plasmid:add_region`, you can demarcate the necessary regions. These are the spawn and throne region.
+
+## Spawn region
+
+The spawn region is where players spawn into the game, both during the waiting period and actual gameplay. It should be added with the marker `spawn`
+
+## Throne region
+
+The throne region is where players are attempting to get to. In winner takes all mode, the last player on the throne at the end of the game is the winner. In scored mode, when players are inside of the throne region they will gain points. **This region is not required in deathmatch mode.**. It should be added with the marker `throne`.
