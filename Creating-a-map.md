@@ -16,4 +16,4 @@ The throne region is where players are attempting to get to. In winner takes all
 
 # Adding the region to the game
 
-In order to add the region to the game, you can either create a plasmid game config which sets the right map id, or you can submit a pull request to this repository to have it added. For an example of such a pull request, see [here](https://github.com/NucleoidMC/koth/pull/9).
+In order to add the region to the game, a game config file must be created which uses the map so it can be played. You can either create a plasmid game config which sets the right map id and use this for private use, or you can submit a pull request to this repository to have it added. For an example of such a pull request, see [here](https://github.com/NucleoidMC/koth/pull/9).
