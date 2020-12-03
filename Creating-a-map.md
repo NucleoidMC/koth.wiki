@@ -13,3 +13,7 @@ The spawn region is where players spawn into the game, both during the waiting p
 ## Throne region
 
 The throne region is where players are attempting to get to. In winner takes all mode, the last player on the throne at the end of the game is the winner. In scored mode, when players are inside of the throne region they will gain points. **This region is not required in deathmatch mode.**. It should be added with the marker `throne`.
+
+# Adding the region to the game
+
+In order to add the region to the game, you can either create a plasmid game config which sets the right map id, or you can submit a pull request to this repository to have it added. For an example of such a pull request, see [here](https://github.com/NucleoidMC/koth/pull/9).
