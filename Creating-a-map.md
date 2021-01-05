@@ -1,3 +1,5 @@
+KotH maps are created using Plasmid's map workspace system. For information on how to work with that system, please see [here](https://github.com/NucleoidMC/plasmid/wiki/Creating-a-Map)!
+
 # Tips on building
 
 If you have any tips on building maps, feel free to share them here!
